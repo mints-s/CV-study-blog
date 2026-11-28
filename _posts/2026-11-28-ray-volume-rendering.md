@@ -200,4 +200,5 @@ $$
 
 [이전: 표현 학습·대조 학습]({{ '/notes/representation-contrastive-learning/' | relative_url }}) · [전체 학습 지도]({{ '/roadmap/' | relative_url }})
 
-**다음 질문:** 지금까지의 좌표·최적화·특징·평가·렌더링은 논문을 읽을 때 어떻게 연결될까? Day 14는 기초 종합 지도와 복습이다.
+**다음 질문:** 지금까지의 좌표·최적화·특징·평가·렌더링은 논문을 읽을 때 어떻게 연결될까? 다음 글은 [Day 14: 기초 종합 지도와 복습]({{ '/notes/foundations-map-review/' | relative_url }})이다.
+
