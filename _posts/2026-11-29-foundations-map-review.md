@@ -196,4 +196,5 @@ Attention의 유효한 한 softmax 행은 후보 가중치 합이 1이다. 반�
 
 [이전: Ray·Volume Rendering]({{ '/notes/ray-volume-rendering/' | relative_url }}) · [전체 학습 지도]({{ '/roadmap/' | relative_url }})
 
-**다음 질문:** 깊은 모델이 얕은 모델보다 훈련 오차까지 높아지는 문제를 잔차 학습은 어떻게 바꾸는가? Day 15부터 ResNet으로 대표 논문 읽기를 시작한다.
+**다음 질문:** 깊은 모델이 얕은 모델보다 훈련 오차까지 높아지는 문제를 잔차 학습은 어떻게 바꾸는가? [Day 15: ResNet]({{ '/notes/resnet/' | relative_url }})에서 대표 논문 읽기를 시작한다.
+

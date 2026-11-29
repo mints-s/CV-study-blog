@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 830" role="img" aria-labelledby="title desc"><title id="title">Original ResNet post-activation blocks</title><desc id="desc">Basic block with identity shortcut and original ResNet-50 res3a with projection and stride two at first one by one convolution. Addition precedes ReLU.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#334155"/></marker></defs><rect width="1120" height="830" fill="#f8fafc"/><style>text{font-family:Arial,sans-serif;fill:#0f172a}.t{font-size:23px;font-weight:bold}.b{font-size:18px}.small{font-size:16px;fill:#475569}</style>
+<text x="40" y="42" class="t" text-anchor="start">ResNet: add first, then ReLU</text>
+<text x="40" y="72" class="small" text-anchor="start">C × H × W   |   Batch axis omitted   |   BN includes learned scale and bias</text>
+<path d="M550 105V735" stroke="#cbd5e1"/>
+<text x="275" y="126" class="t" text-anchor="middle">A. Basic block — same shape</text>
+<text x="835" y="126" class="t" text-anchor="middle">B. Original ResNet-50 — res3a</text>
+<rect x="90" y="160" width="260" height="64" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="220.0" y="198.0" class="b" text-anchor="middle">x: 64 × 56 × 56</text>
+<path d="M220 224V270" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="90" y="270" width="260" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="220.0" y="297" class="b" text-anchor="middle">3×3 Conv, 64; stride 1</text>
+<text x="220.0" y="321" class="small" text-anchor="middle">BN → ReLU</text>
+<path d="M220 340V390" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="90" y="390" width="260" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="220.0" y="417" class="b" text-anchor="middle">3×3 Conv, 64; stride 1</text>
+<text x="220.0" y="441" class="small" text-anchor="middle">BN (no ReLU here)</text>
+<path d="M220 460V547" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="220" cy="570" r="23" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="220" y="577" class="b" text-anchor="middle">+</text>
+<path d="M350 192H455V570H245" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="435" y="373" class="small" text-anchor="end">Identity</text>
+<path d="M220 593V630" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="90" y="630" width="260" height="55" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="220.0" y="663.5" class="b" text-anchor="middle">ReLU</text>
+<path d="M220 685V718" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="220" y="746" class="b" text-anchor="middle">z: 64 × 56 × 56</text>
+<rect x="585" y="160" width="260" height="64" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="715.0" y="198.0" class="b" text-anchor="middle">x: 256 × 56 × 56</text>
+<path d="M715 224V260" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="585" y="260" width="260" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="715.0" y="287" class="b" text-anchor="middle">1×1 Conv, 128; stride 2</text>
+<text x="715.0" y="311" class="small" text-anchor="middle">BN → ReLU | 128 × 28 × 28</text>
+<path d="M715 330V360" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="585" y="360" width="260" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="715.0" y="387" class="b" text-anchor="middle">3×3 Conv, 128; stride 1</text>
+<text x="715.0" y="411" class="small" text-anchor="middle">BN → ReLU | 128 × 28 × 28</text>
+<path d="M715 430V460" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="585" y="460" width="260" height="70" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="715.0" y="487" class="b" text-anchor="middle">1×1 Conv, 512; stride 1</text>
+<text x="715.0" y="511" class="small" text-anchor="middle">BN | 512 × 28 × 28</text>
+<path d="M715 530V547" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="715" cy="570" r="23" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="715" y="577" class="b" text-anchor="middle">+</text>
+<path d="M845 192H980V320" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="875" y="320" width="210" height="90" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="980.0" y="347" class="b" text-anchor="middle">1×1 Conv, 512</text>
+<text x="980.0" y="371" class="small" text-anchor="middle">stride 2 → BN</text>
+<text x="965" y="450" class="small" text-anchor="end">512 × 28 × 28</text>
+<path d="M980 410V570H740" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M715 593V630" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="585" y="630" width="260" height="55" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="715.0" y="663.5" class="b" text-anchor="middle">ReLU</text>
+<path d="M715 685V718" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="715" y="746" class="b" text-anchor="middle">z: 512 × 28 × 28</text>
+<text x="40" y="792" class="small" text-anchor="start">Reconstructed from He et al., arXiv:1512.03385v1, Fig. 2/5 and official deploy prototxt.</text>
+</svg>
