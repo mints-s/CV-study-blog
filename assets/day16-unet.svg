@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" role="img" aria-labelledby="title"><title id="title">Original U-Net spatial sizes and crop-concat paths</title><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#334155"/></marker></defs><rect width="1000" height="780" fill="#f8fafc"/><style>text{font:18px Arial;fill:#0f172a}.small{font-size:15px}.title{font-size:26px;font-weight:bold}</style>
+<text x="35" y="45" class="title" text-anchor="start">U-Net: spatial sizes after each pair of valid convolutions</text>
+<text x="35" y="76" class="small" text-anchor="start">Square side length in pixels · C = channels · Reconstruction of original Figure 1</text>
+<text x="200" y="119" class="" text-anchor="middle">Input: 1 × 572 × 572</text>
+<text x="800" y="119" class="" text-anchor="middle">Output: 2 × 388 × 388</text>
+<path d="M200 130V160" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<path d="M800 160V130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="900" y="147" class="small" text-anchor="middle">1×1 conv</text>
+<rect x="70" y="160" width="260" height="65" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="200" y="198" class="" text-anchor="middle">64 C · 568 × 568</text>
+<rect x="670" y="160" width="260" height="65" rx="12" fill="#dcfce7" stroke="#64748b"/>
+<text x="800" y="198" class="" text-anchor="middle">64 C · 388 × 388</text>
+<path d="M330 192H670" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="500" y="179" class="small" text-anchor="middle">crop 568 → 392; concat</text>
+<path d="M200 225V275" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="77" y="254" class="small" text-anchor="middle">pool → conv×2</text>
+<path d="M800 275V225" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="902" y="254" class="small" text-anchor="middle">up → conv×2</text>
+<rect x="70" y="275" width="260" height="65" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="200" y="313" class="" text-anchor="middle">128 C · 280 × 280</text>
+<rect x="670" y="275" width="260" height="65" rx="12" fill="#dcfce7" stroke="#64748b"/>
+<text x="800" y="313" class="" text-anchor="middle">128 C · 196 × 196</text>
+<path d="M330 307H670" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="500" y="294" class="small" text-anchor="middle">crop 280 → 200; concat</text>
+<path d="M200 340V390" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="77" y="369" class="small" text-anchor="middle">pool → conv×2</text>
+<path d="M800 390V340" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="902" y="369" class="small" text-anchor="middle">up → conv×2</text>
+<rect x="70" y="390" width="260" height="65" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="200" y="428" class="" text-anchor="middle">256 C · 136 × 136</text>
+<rect x="670" y="390" width="260" height="65" rx="12" fill="#dcfce7" stroke="#64748b"/>
+<text x="800" y="428" class="" text-anchor="middle">256 C · 100 × 100</text>
+<path d="M330 422H670" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="500" y="409" class="small" text-anchor="middle">crop 136 → 104; concat</text>
+<path d="M200 455V505" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="77" y="484" class="small" text-anchor="middle">pool → conv×2</text>
+<path d="M800 505V455" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="902" y="484" class="small" text-anchor="middle">up → conv×2</text>
+<rect x="70" y="505" width="260" height="65" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="200" y="543" class="" text-anchor="middle">512 C · 64 × 64</text>
+<rect x="670" y="505" width="260" height="65" rx="12" fill="#dcfce7" stroke="#64748b"/>
+<text x="800" y="543" class="" text-anchor="middle">512 C · 52 × 52</text>
+<path d="M330 537H670" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="500" y="524" class="small" text-anchor="middle">crop 64 → 56; concat</text>
+<rect x="370" y="635" width="260" height="65" rx="12" fill="#fef3c7" stroke="#64748b"/>
+<text x="500" y="673" class="" text-anchor="middle">1024 C · 28 × 28</text>
+<path d="M200 570V667H370" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="330" y="612" class="small" text-anchor="middle">pool → conv×2</text>
+<path d="M630 667H800V570" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="620" y="612" class="small" text-anchor="middle">up → concat → conv×2</text>
+<text x="35" y="744" class="small" text-anchor="start">Dashed: cropped encoder features join upsampled features before the decoder convolutions.</text>
+</svg>
