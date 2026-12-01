@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 17,
+  "next_day": 18,
   "items": [
     {
       "day": 1,
@@ -123,8 +123,9 @@
     {
       "day": 17,
       "title": "Faster R-CNN",
-      "status": "planned",
-      "url": null
+      "status": "published",
+      "url": "/notes/faster-r-cnn/",
+      "published_date": "2026-12-02"
     },
     {
       "day": 18,

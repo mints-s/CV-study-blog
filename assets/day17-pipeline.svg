@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="title"><title id="title">Faster R-CNN shared features and two-stage inference</title><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#334155"/></marker></defs><rect width="1000" height="760" fill="#f8fafc"/><style>text{font:18px Arial;fill:#0f172a}.small{font-size:16px}.title{font-size:27px;font-weight:bold}</style>
+<text x="500" y="45" class="title" text-anchor="middle">Faster R-CNN: share features, then detect</text>
+<rect x="350" y="80" width="300" height="75" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="500.0" y="109" class="" text-anchor="middle">Image → backbone</text>
+<text x="500.0" y="134" class="small" text-anchor="middle">One full-image feature computation</text>
+<path d="M500 155V185" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="350" y="185" width="300" height="75" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="500.0" y="214" class="" text-anchor="middle">Shared feature map</text>
+<text x="500.0" y="239" class="small" text-anchor="middle">H × W × C</text>
+<path d="M350 223H195V300" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="40" y="300" width="310" height="75" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="195.0" y="329" class="" text-anchor="middle">RPN: sliding conv + heads</text>
+<text x="195.0" y="354" class="small" text-anchor="middle">2k objectness logits + 4k deltas</text>
+<path d="M195 375V420" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="40" y="420" width="310" height="75" rx="12" fill="#dbeafe" stroke="#64748b"/>
+<text x="195.0" y="449" class="" text-anchor="middle">Decode → clip/filter → NMS</text>
+<text x="195.0" y="474" class="small" text-anchor="middle">Anchor references → proposals</text>
+<path d="M650 223H790V420" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="875" y="330" class="small" text-anchor="middle">Feature values</text>
+<rect x="640" y="420" width="310" height="75" rx="12" fill="#dcfce7" stroke="#64748b"/>
+<text x="795.0" y="449" class="" text-anchor="middle">RoI pooling</text>
+<text x="795.0" y="474" class="small" text-anchor="middle">Features + proposal coordinates</text>
+<path d="M350 457H640" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="495" y="439" class="small" text-anchor="middle">Proposal coordinates</text>
+<path d="M795 495V540" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="640" y="540" width="310" height="75" rx="12" fill="#dcfce7" stroke="#64748b"/>
+<text x="795.0" y="569" class="" text-anchor="middle">Detection head</text>
+<text x="795.0" y="594" class="small" text-anchor="middle">Classes + box refinement</text>
+<path d="M795 615V655" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="640" y="655" width="310" height="75" rx="12" fill="#fef3c7" stroke="#64748b"/>
+<text x="795.0" y="684" class="" text-anchor="middle">Final detections</text>
+<text x="795.0" y="709" class="small" text-anchor="middle">Postprocessing / class-wise NMS</text>
+<text x="260" y="585" class="small" text-anchor="middle">k = 9: 18 cls logits, 36 box values</text>
+<text x="260" y="615" class="small" text-anchor="middle">Objectness ≠ final class score</text>
+<text x="270" y="710" class="small" text-anchor="middle">Reconstructed from Ren et al., v3, Figures 2–3.</text>
+</svg>
