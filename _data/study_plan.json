@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 18,
+  "next_day": 19,
   "items": [
     {
       "day": 1,
@@ -130,8 +130,9 @@
     {
       "day": 18,
       "title": "ViT",
-      "status": "planned",
-      "url": null
+      "status": "published",
+      "url": "/notes/vit/",
+      "published_date": "2026-12-03"
     },
     {
       "day": 19,

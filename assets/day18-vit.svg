@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810" role="img" aria-labelledby="title desc">
+<title id="title">ViT-B/16의 입력 차원과 Pre-LN 잔차 블록</title>
+<desc id="desc">224 RGB 입력은 196개 패치가 된다. CLS와 위치 정보를 추가한 197×768 시퀀스를 12개의 encoder 블록에 넣는다. 각 블록은 LN, attention, 잔차 합과 LN, MLP, 잔차 합으로 구성된다. 최종 LN과 CLS 선택 후 분류 head에 입력한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#47617c" stroke-width="1.3"/></marker></defs>
+<rect width="1100" height="810" rx="20" fill="#f5f8fc"/>
+<style>text{font-family:'Noto Sans CJK KR','Noto Sans',sans-serif;fill:#17314d} .h{font-size:26px;font-weight:700}.t{font-size:19px}.m{font-size:16px}.dim{font-size:17px;fill:#355f85}.edge{fill:none;stroke:#47617c;stroke-width:2;marker-end:url(#arrow)}</style>
+<text x="40" y="48" class="h" text-anchor="start">ViT-B/16 · 패치에서 분류 표현까지</text>
+<text x="40" y="80" class="m" text-anchor="start">교육용 입력: 224 × 224 RGB, P = 16, D = 768, heads = 12</text>
+<rect x="40" y="115" width="170" height="84" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="125.0" y="157.0" class="t" text-anchor="middle">RGB 이미지</text>
+<text x="125.0" y="183.0" class="dim" text-anchor="middle">224 × 224 × 3</text>
+<rect x="260" y="115" width="180" height="84" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="350.0" y="157.0" class="t" text-anchor="middle">패치 196개</text>
+<text x="350.0" y="183.0" class="dim" text-anchor="middle">196 × (16² × 3)</text>
+<rect x="490" y="115" width="190" height="84" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="585.0" y="157.0" class="t" text-anchor="middle">공유 선형 투영</text>
+<text x="585.0" y="183.0" class="dim" text-anchor="middle">196 × 768</text>
+<rect x="760" y="115" width="280" height="84" rx="10" fill="#e7f4f1" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="900.0" y="157.0" class="t" text-anchor="middle">CLS 추가 + 위치 정보</text>
+<text x="900.0" y="183.0" class="dim" text-anchor="middle">197 × 768</text>
+<path class="edge" d="M210 157 H250"/>
+<path class="edge" d="M440 157 H480"/>
+<path class="edge" d="M680 157 H750"/>
+<text x="785" y="230" class="m" text-anchor="middle">Epos: 197 × 768</text>
+<text x="40" y="284" class="h" text-anchor="start">Encoder block · 모든 입출력은 197 × 768</text>
+<rect x="40" y="310" width="1000" height="235" rx="14" fill="#edf3f9" stroke="#c2d1e0"/>
+<rect x="70" y="400" width="95" height="62" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="117.5" y="438.0" class="t" text-anchor="middle">LN</text>
+<rect x="195" y="400" width="165" height="62" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="277.5" y="431.0" class="t" text-anchor="middle">MSA</text>
+<text x="277.5" y="457.0" class="dim" text-anchor="middle">12 heads</text>
+<rect x="480" y="400" width="95" height="62" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="527.5" y="438.0" class="t" text-anchor="middle">LN</text>
+<rect x="610" y="400" width="210" height="62" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="715.0" y="431.0" class="t" text-anchor="middle">MLP</text>
+<text x="715.0" y="457.0" class="dim" text-anchor="middle">768 → 3072 → 768</text>
+<circle cx="420" cy="431" r="22" fill="#e7f4f1" stroke="#47998d" stroke-width="2"/>
+<text x="420" y="438" class="t" text-anchor="middle">+</text>
+<circle cx="880" cy="431" r="22" fill="#e7f4f1" stroke="#47998d" stroke-width="2"/>
+<text x="880" y="438" class="t" text-anchor="middle">+</text>
+<path class="edge" d="M50 431 H68"/>
+<path class="edge" d="M165 431 H192"/>
+<path class="edge" d="M360 431 H395"/>
+<path class="edge" d="M444 431 H478"/>
+<path class="edge" d="M575 431 H607"/>
+<path class="edge" d="M820 431 H855"/>
+<path class="edge" d="M904 431 H1015"/>
+<path class="edge" d="M55 431 V355 H420 V407"/>
+<path class="edge" d="M458 431 V355 H880 V407"/>
+<text x="239" y="345" class="m" text-anchor="middle">입력 잔차</text>
+<text x="670" y="345" class="m" text-anchor="middle">attention 이후 잔차</text>
+<text x="540" y="510" class="m" text-anchor="middle">LN → 연산 → 잔차 합을 두 번 수행한다.</text>
+<path class="edge" d="M900 200 V260 H1065 V575 H280 V608"/>
+<text x="970" y="564" class="m" text-anchor="middle">입력 시퀀스</text>
+<rect x="160" y="615" width="240" height="85" rx="10" fill="#e7f4f1" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="280.0" y="657.5" class="t" text-anchor="middle">Encoder block × 12</text>
+<text x="280.0" y="683.5" class="dim" text-anchor="middle">197 × 768</text>
+<rect x="450" y="615" width="220" height="85" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="560.0" y="657.5" class="t" text-anchor="middle">최종 LN → CLS 선택</text>
+<text x="560.0" y="683.5" class="dim" text-anchor="middle">768</text>
+<rect x="745" y="615" width="240" height="85" rx="10" fill="#ffffff" stroke="#c2d1e0" stroke-width="1.5"/>
+<text x="865.0" y="657.5" class="t" text-anchor="middle">Downstream 선형 head</text>
+<text x="865.0" y="683.5" class="dim" text-anchor="middle">K개 클래스 점수</text>
+<path class="edge" d="M400 658 H447"/>
+<path class="edge" d="M670 658 H742"/>
+<text x="40" y="755" class="m" text-anchor="start">CLS도 attention에 참여한다. MLP는 토큰별로 같은 가중치를 적용한다.</text>
+<text x="40" y="783" class="m" text-anchor="start">원문 Figure 1·식 (1)–(4)에 근거한 자체 도식 · dropout·bias 표기 생략</text>
+</svg>

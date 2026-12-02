@@ -214,7 +214,7 @@ A와 B의 교집합은 81, 합집합은 119이므로 IoU=81/119≈0.680672다. *
 
 [이전: U-Net]({{ '/notes/u-net/' | relative_url }}) · [평가 복습]({{ '/notes/detection-segmentation-evaluation/' | relative_url }}) · [전체 지도]({{ '/roadmap/' | relative_url }})
 
-**다음 질문:** 이미지의 특징 추출 자체를 합성곱 대신 토큰 간 attention으로 구성하면 무엇이 달라지는가? Day 18의 ViT에서 이어간다.
+**다음 질문:** 이미지의 특징 추출 자체를 합성곱 대신 토큰 간 attention으로 구성하면 무엇이 달라지는가? [Day 18의 ViT]({{ '/notes/vit/' | relative_url }})에서 이어간다.
 
 ## 출처와 확인 범위
 
@@ -223,3 +223,4 @@ A와 B의 교집합은 81, 합집합은 119이므로 IoU=81/119≈0.680672다. *
 3. [저자 Python port](https://github.com/rbgirshick/py-faster-rcnn), README의 구현 차이와 재현 안내를 확인했다.
 
 확인일: 2026-12-02. 도식과 수치 예제는 자체 작성했다. 원문 성능 실험은 재현하지 않았다.
+
