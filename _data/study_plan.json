@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 19,
+  "next_day": 20,
   "items": [
     {
       "day": 1,
@@ -137,8 +137,9 @@
     {
       "day": 19,
       "title": "CLIP",
-      "status": "planned",
-      "url": null
+      "status": "published",
+      "url": "/notes/clip/",
+      "published_date": "2026-12-04"
     },
     {
       "day": 20,
