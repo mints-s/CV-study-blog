@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="740" viewBox="0 0 1100 740" role="img" aria-labelledby="title desc"><title id="title">NeRF의 밀도·색 경로와 계층 sampling</title><desc id="desc">위치에서 밀도와 특징을 얻고 특징과 방향에서 색을 얻는다. Coarse 64개 표본의 가중치로 128개를 추가한다. Fine은 합친 192개를 조회한다.</desc><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#354a60"/></marker></defs><rect width="1100" height="740" fill="#f4f7fb" rx="20"/><style>text{font-family:'Noto Sans CJK KR',sans-serif;fill:#17314d;font-size:18px}.h{font-size:25px;font-weight:bold}.small{font-size:16px}.edge{fill:none;stroke:#354a60;stroke-width:2;marker-end:url(#a)}</style>
+<text x="35" y="45" class="h" text-anchor="start">NeRF · 한 장면의 공간 함수와 미분 가능한 렌더링</text>
+<text x="35" y="90" class="h" text-anchor="start">1. 각 표본의 색·밀도를 예측한다</text>
+<rect x="35" y="120" width="185" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="127.5" y="150" class="" text-anchor="middle">위치 x → encoding</text>
+<text x="127.5" y="176" class="small" text-anchor="middle">광선 위의 3D 위치</text>
+<rect x="270" y="120" width="200" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="370.0" y="150" class="" text-anchor="middle">위치 MLP</text>
+<text x="370.0" y="176" class="small" text-anchor="middle">특징 h(x) 생성</text>
+<rect x="535" y="110" width="190" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="630.0" y="140" class="" text-anchor="middle">밀도 σ(x)</text>
+<text x="630.0" y="166" class="small" text-anchor="middle">방향 입력 없음</text>
+<rect x="535" y="245" width="190" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="630.0" y="275" class="" text-anchor="middle">색 경로</text>
+<text x="630.0" y="301" class="small" text-anchor="middle">h(x)와 γ(d) 연결</text>
+<rect x="800" y="245" width="235" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="917.5" y="275" class="" text-anchor="middle">RGB c(x,d)</text>
+<text x="917.5" y="301" class="small" text-anchor="middle">시점 의존 색</text>
+<rect x="270" y="245" width="200" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="370.0" y="275" class="" text-anchor="middle">방향 d → encoding</text>
+<text x="370.0" y="301" class="small" text-anchor="middle">단위 방향 벡터</text>
+<path class="edge" d="M220 157 H267"/>
+<path class="edge" d="M470 157 H532"/>
+<path class="edge" d="M470 175 H500 V270 H532"/>
+<path class="edge" d="M470 283 H532"/>
+<path class="edge" d="M725 283 H797"/>
+<text x="35" y="375" class="h" text-anchor="start">2. 광선별로 표본을 배분하고 색을 합성한다</text>
+<rect x="35" y="415" width="230" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="150.0" y="445" class="" text-anchor="middle">Coarse 64개 조회</text>
+<text x="150.0" y="471" class="small" text-anchor="middle">가중치 wᵢ = Tᵢ αᵢ</text>
+<rect x="365" y="415" width="250" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="490.0" y="445" class="" text-anchor="middle">추가 128개 표본</text>
+<text x="490.0" y="471" class="small" text-anchor="middle">coarse 가중치 기반 분포</text>
+<rect x="750" y="415" width="285" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="892.5" y="445" class="" text-anchor="middle">기존 64 + 추가 128</text>
+<text x="892.5" y="471" class="small" text-anchor="middle">합친 위치를 정렬한다</text>
+<path class="edge" d="M265 453 H362"/>
+<path class="edge" d="M615 453 H747"/>
+<rect x="750" y="560" width="285" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="892.5" y="590" class="" text-anchor="middle">Fine 192개 조회</text>
+<text x="892.5" y="616" class="small" text-anchor="middle">σᵢ, cᵢ → αᵢ, Tᵢ, wᵢ</text>
+<rect x="365" y="560" width="250" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="490.0" y="590" class="" text-anchor="middle">픽셀 색 = Σ wᵢ cᵢ</text>
+<text x="490.0" y="616" class="small" text-anchor="middle">배경이 있으면 잔여분 합성</text>
+<rect x="35" y="560" width="230" height="75" rx="9" fill="white" stroke="#b9c9da"/>
+<text x="150.0" y="590" class="" text-anchor="middle">촬영 픽셀과 손실</text>
+<text x="150.0" y="616" class="small" text-anchor="middle">coarse·fine 각각 감독</text>
+<path class="edge" d="M892 490 V557"/>
+<path class="edge" d="M750 598 H618"/>
+<path class="edge" d="M365 598 H268"/>
+<text x="35" y="686" class="small" text-anchor="start">총 조회 수 = 64 + 192 = 256 / ray. 최종 출력은 fine 렌더링이다.</text>
+<text x="35" y="716" class="small" text-anchor="start">원문 Figure 2·7, §5.2에 근거한 자체 도식 · activation·skip connection 세부 표기 생략</text>
+</svg>

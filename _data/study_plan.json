@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 20,
+  "next_day": 21,
   "items": [
     {
       "day": 1,
@@ -144,8 +144,9 @@
     {
       "day": 20,
       "title": "NeRF",
-      "status": "planned",
-      "url": null
+      "status": "published",
+      "url": "/notes/nerf/",
+      "published_date": "2026-12-05"
     },
     {
       "day": 21,
