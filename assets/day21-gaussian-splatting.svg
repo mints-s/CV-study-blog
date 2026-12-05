@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="810" viewBox="0 0 1100 810" role="img" aria-labelledby="title desc"><title id="title">3DGS의 투영·합성과 수치 예제</title><desc id="desc">Gaussian 속성을 투영하고 타일과 깊이로 정렬해 합성한다. 영상 손실로 속성과 개수를 조절한다. 예제의 화면 타원 축 크기는 5와 10 pixel이다.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#40556b"/></marker></defs><rect width="1100" height="810" rx="20" fill="#f4f7fb"/><style>text{font-family:'Noto Sans CJK KR',sans-serif;fill:#17314d;font-size:19px}.h{font-size:25px;font-weight:bold}.small{font-size:16px}.edge{fill:none;stroke:#40556b;stroke-width:2;marker-end:url(#arrow)}</style>
+<text x="35" y="46" class="h" text-anchor="start">3D Gaussian Splatting · 표현과 렌더러를 함께 설계한다</text>
+<text x="35" y="87" class="h" text-anchor="start">1. 학습·렌더링 경로</text>
+<rect x="35" y="115" width="240" height="80" rx="10" fill="white" stroke="#b9c9da"/>
+<text x="155.0" y="147" class="" text-anchor="middle">SfM 카메라·희소 점</text>
+<text x="155.0" y="174" class="small" text-anchor="middle">점 위치에서 초기화한다</text>
+<rect x="405" y="115" width="270" height="80" rx="10" fill="white" stroke="#b9c9da"/>
+<text x="540.0" y="147" class="" text-anchor="middle">3D Gaussian 집합</text>
+<text x="540.0" y="174" class="small" text-anchor="middle">μ · scale · rotation · opacity · SH</text>
+<rect x="805" y="115" width="260" height="80" rx="10" fill="white" stroke="#b9c9da"/>
+<text x="935.0" y="147" class="" text-anchor="middle">화면의 2D Gaussian</text>
+<text x="935.0" y="174" class="small" text-anchor="middle">중심 투영 + 공분산 근사</text>
+<path class="edge" d="M275 155 H402"/>
+<path class="edge" d="M675 155 H802"/>
+<text x="742" y="139" class="small" text-anchor="middle">카메라</text>
+<rect x="805" y="270" width="260" height="80" rx="10" fill="white" stroke="#b9c9da"/>
+<text x="935.0" y="302" class="" text-anchor="middle">타일·깊이 정렬</text>
+<text x="935.0" y="329" class="small" text-anchor="middle">16 × 16 pixel / 중심 깊이</text>
+<rect x="405" y="270" width="270" height="80" rx="10" fill="white" stroke="#b9c9da"/>
+<text x="540.0" y="302" class="" text-anchor="middle">앞→뒤 α 합성</text>
+<text x="540.0" y="329" class="small" text-anchor="middle">색 C = Σ Tᵢ αᵢ cᵢ + T끝 c배경</text>
+<rect x="35" y="270" width="240" height="80" rx="10" fill="white" stroke="#b9c9da"/>
+<text x="155.0" y="302" class="" text-anchor="middle">촬영 영상과 손실</text>
+<text x="155.0" y="329" class="small" text-anchor="middle">속성 갱신 + clone / split / prune</text>
+<path class="edge" d="M935 195 V267"/>
+<path class="edge" d="M805 310 H678"/>
+<path class="edge" d="M405 310 H278"/>
+<text x="348" y="389" class="small" text-anchor="middle">역전파·개수 조절 후 다시 렌더링</text>
+<path class="edge" d="M35 310 H18 V215 H540 V198"/>
+<text x="35" y="449" class="h" text-anchor="start">2. 투영 수치 예제 · low-pass 보정 전</text>
+<rect x="35" y="475" width="520" height="285" rx="12" fill="white" stroke="#b9c9da"/>
+<text x="60" y="510" class="" text-anchor="start">μ = (0, 0, 2), fₓ = fᵧ = 100 pixel</text>
+<text x="60" y="550" class="" text-anchor="start">Σ = diag(0.01, 0.04, 0.09)</text>
+<text x="60" y="590" class="" text-anchor="start">J = [[50, 0, 0], [0, 50, 0]]</text>
+<text x="60" y="630" class="" text-anchor="start">Σ₂D = diag(25, 100) pixel²</text>
+<text x="60" y="678" class="" text-anchor="start">d = (5, 0) pixel → g = exp(−1/2)</text>
+<text x="60" y="717" class="" text-anchor="start">opacity 0.8 → 픽셀 α ≈ 0.485225</text>
+<rect x="585" y="475" width="480" height="285" rx="12" fill="white" stroke="#b9c9da"/>
+<text x="610" y="509" class="small" text-anchor="start">화면 등고선: dᵀΣ₂D⁻¹d = 1</text>
+<ellipse cx="790" cy="624" rx="40" ry="80" fill="#d5f1e9" stroke="#268c79" stroke-width="2"/>
+<path class="edge" d="M695 624 H945"/>
+<path class="edge" d="M790 716 V527"/>
+<text x="957" y="630" class="small" text-anchor="start">u</text>
+<text x="800" y="539" class="small" text-anchor="start">v</text>
+<circle cx="790" cy="624" r="4" fill="#17314d"/><circle cx="830" cy="624" r="5" fill="#df754e"/>
+<text x="771" y="645" class="small" text-anchor="start">m</text>
+<text x="845" y="609" class="small" text-anchor="start">(5, 0) pixel</text>
+<text x="670" y="581" class="small" text-anchor="start">10 pixel</text>
+<path d="M737 544 H747 M742 544 V624 M737 624 H747" stroke="#268c79" fill="none"/>
+<text x="610" y="739" class="small" text-anchor="start">등고선 값 g ≈ 0.606531 · 확률 68% 경계가 아니다</text>
+<text x="35" y="791" class="small" text-anchor="start">원문 Figure 2·4 및 식 (3)–(6)을 재구성한 자체 도식 · 타원의 종횡비 1:2를 유지했다</text>
+</svg>
