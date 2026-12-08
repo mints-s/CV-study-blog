@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 22,
+  "next_day": 23,
   "items": [
     {
       "day": 1,
@@ -158,12 +158,13 @@
     {
       "day": 22,
       "title": "SIFT: 스케일 불변 특징과 대응점",
-      "status": "planned",
-      "url": null,
+      "status": "published",
+      "url": "/notes/sift/",
       "phase": "대표 연구 보강",
       "scheduled_date": "2026-12-09",
       "note": "SfM 입력의 기반인 특징 검출·기술자·매칭을 대표 연구로 보강한다.",
-      "source": "https://www.cs.ubc.ca/~lowe/keypoints/"
+      "source": "https://www.cs.ubc.ca/~lowe/keypoints/",
+      "published_date": "2026-12-09"
     },
     {
       "day": 23,

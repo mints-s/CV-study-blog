@@ -229,7 +229,7 @@ Table 1의 3DGS 30k는 Tanks&Temples의 Truck·Train 두 장면에서 PSNR 23.14
 
 [이전: NeRF]({{ '/notes/nerf/' | relative_url }}) · [카메라 투영]({{ '/notes/pinhole-camera-intrinsics-extrinsics/' | relative_url }}) · [전체 학습 지도]({{ '/roadmap/' | relative_url }})
 
-첫 21회의 기초·대표 논문 묶음을 마쳤다. 다음 묶음은 **SIFT → SuperPoint → SuperGlue**다. 장면 복원의 출발점인 대응점 문제로 돌아가, 대표적인 수작업 특징을 먼저 보강하고 학습 기반 검출·기술자로 확장한 뒤 attention·최적 수송을 이용한 매칭으로 연결한다. SuperPoint를 SIFT의 단순 개정판으로 보거나 SuperGlue를 특징 검출기로 혼동하지 않는다. 이 세 회차는 예정 목록이며 본문 리뷰는 각 실행에서 원문·코드를 다시 확인해 작성한다. [3]
+첫 21회의 기초·대표 논문 묶음을 마쳤다. 다음 묶음은 [SIFT]({{ '/notes/sift/' | relative_url }}) → SuperPoint → SuperGlue다. 장면 복원의 출발점인 대응점 문제로 돌아가, 대표적인 수작업 특징을 먼저 보강하고 학습 기반 검출·기술자로 확장한 뒤 attention·최적 수송을 이용한 매칭으로 연결한다. SuperPoint를 SIFT의 단순 개정판으로 보거나 SuperGlue를 특징 검출기로 혼동하지 않는다. SIFT는 공개했으며 나머지 회차는 각 실행에서 원문·코드를 다시 확인해 작성한다. [3]
 
 ## 출처와 확인 범위
 
@@ -238,3 +238,4 @@ Table 1의 3DGS 30k는 Tanks&Temples의 Truck·Train 두 장면에서 PSNR 23.14
 3. 후속 주제 선정에는 [Lowe의 SIFT 저자 페이지](https://www.cs.ubc.ca/~lowe/keypoints/), [SuperPoint v4 초록·서지](https://arxiv.org/abs/1712.07629v4), [SuperGlue v2 초록·서지](https://arxiv.org/abs/1911.11763v2)를 확인했다. 이 확인 범위는 후속 논문의 상세 리뷰 완료를 의미하지 않는다.
 
 확인일: 2026-12-06. 본문·도식·수치 예제는 자체 작성했다. 원문 사실·해석·미실행 아이디어를 구별하며, GPU 학습·성능 benchmark는 실행하지 않았다.
+
