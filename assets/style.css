@@ -3,9 +3,10 @@
 .note-tools { display: grid; justify-items: end; gap: 8px; }
 .note-tools .search { display: flex; align-items: center; }
 @media (max-width: 850px) { .note-tools { width: 100%; } .note-tools input { min-width: 0; } }
-.view-switch { display: flex; gap: 4px; }
-.view-switch button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: white; color: var(--ink); cursor: pointer; font-size: 14px; }
-.view-switch button[aria-pressed="true"] { background: var(--green); color: white; border-color: var(--green); }
+.view-switch { display: flex; gap: 4px; transform: translateX(3px); }
+.view-switch button { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
+.view-switch svg { stroke-width: 2.1; }
+.view-switch button[aria-pressed="true"] { color: var(--green); }
 .row-day { display: none; }
 .library[data-view="list"] .note-card { display: block; background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
 .library[data-view="list"] .note-card:hover { background: var(--mint); box-shadow: none; }
