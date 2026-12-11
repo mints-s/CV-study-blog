@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 23,
+  "next_day": 24,
   "items": [
     {
       "day": 1,
@@ -169,12 +169,13 @@
     {
       "day": 23,
       "title": "SuperPoint: 학습 기반 검출과 기술자",
-      "status": "planned",
-      "url": null,
+      "status": "published",
+      "url": "/notes/superpoint/",
       "phase": "후속 개선",
       "scheduled_date": "2026-12-12",
       "note": "수작업 특징 이후 학습 기반 검출·기술자와 homographic adaptation으로 확장한다. SIFT의 직접 개정판이라는 뜻은 아니다.",
-      "source": "https://arxiv.org/abs/1712.07629v4"
+      "source": "https://arxiv.org/abs/1712.07629v4",
+      "published_date": "2026-12-12"
     },
     {
       "day": 24,
