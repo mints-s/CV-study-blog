@@ -89,6 +89,6 @@ Fig. 1은 기하 대응, 2는 학습 단계, 3은 두 디코더, 4는 합성 사
 
 </details>
 
-다음 회차 **SuperGlue**는 한 점의 기술자만 보면 모호한 대응을 주변 점들의 배치로 가려낼 수 있는지 다룬다. [이전 글 SIFT]({{ '/notes/sift/' | relative_url }}) · [학습 지도]({{ '/roadmap/' | relative_url }})
+다음 회차 [SuperGlue]({{ '/notes/superglue/' | relative_url }})는 한 점의 기술자만 보면 모호한 대응을 주변 점들의 배치로 가려낼 수 있는지 다룬다. [이전 글 SIFT]({{ '/notes/sift/' | relative_url }}) · [학습 지도]({{ '/roadmap/' | relative_url }})
 
 **출처 확인일은 2026-12-12이다.** 위 성능은 저자의 실험 결과다. 자체 도식과 좌표·차이 계산을 검산했으며 벤치마크 재실행은 수행하지 않았다. [원문과 버전 기록](https://arxiv.org/abs/1712.07629) · [저자 배포 데모와 사용 설명](https://github.com/magicleap/SuperPointPretrainedNetwork)
