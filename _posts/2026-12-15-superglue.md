@@ -94,6 +94,6 @@ $$
 
 </details>
 
-다음 회차는 **FlowNet**이다. 특징이 검출된 몇 점에서 출발한 질문을, 영상의 모든 픽셀이 어디로 움직였는지 추정하는 광류 문제로 확장한다. [이전 글 SuperPoint]({{ '/notes/superpoint/' | relative_url }}) · [에피폴라 기하]({{ '/notes/epipolar-geometry/' | relative_url }}) · [전체 학습 지도]({{ '/roadmap/' | relative_url }})
+다음 회차는 [FlowNet]({{ '/notes/flownet/' | relative_url }})이다. 특징이 검출된 몇 점에서 출발한 질문을, 영상의 모든 픽셀이 어디로 움직였는지 추정하는 광류 문제로 확장한다. [이전 글 SuperPoint]({{ '/notes/superpoint/' | relative_url }}) · [에피폴라 기하]({{ '/notes/epipolar-geometry/' | relative_url }}) · [전체 학습 지도]({{ '/roadmap/' | relative_url }})
 
 **출처와 검증 범위.** 2026-12-15에 [논문·부록](https://arxiv.org/pdf/1911.11763), [공식 평가 설명](https://github.com/magicleap/SuperGluePretrainedNetwork), [로그 공간 Sinkhorn과 대응 선택 코드](https://github.com/magicleap/SuperGluePretrainedNetwork/blob/master/models/superglue.py)를 확인했다. 그림의 행렬과 차이 계산은 자체 예제이며, 실험표는 원문에서 옮긴 값이다. 벤치마크를 재실행하지 않았다.
