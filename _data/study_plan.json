@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 26,
+  "next_day": 27,
   "items": [
     {
       "day": 1,
@@ -202,12 +202,13 @@
     {
       "day": 26,
       "title": "RAFT · 모든 위치 쌍의 상관관계로 광류를 갱신한다",
-      "status": "planned",
-      "url": null,
+      "status": "published",
+      "url": "/notes/raft/",
       "phase": "후속 개선",
       "scheduled_date": "2026-12-21",
       "note": "상관 볼륨에서 정보를 반복 조회하는 광류 추정을 읽는다.",
-      "source": "https://arxiv.org/abs/2003.12039"
+      "source": "https://arxiv.org/abs/2003.12039",
+      "published_date": "2026-12-21"
     },
     {
       "day": 27,
