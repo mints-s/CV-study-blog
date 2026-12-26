@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 28,
+  "next_day": 29,
   "items": [
     {
       "day": 1,
@@ -224,12 +224,13 @@
     {
       "day": 28,
       "title": "PointNet · 순서 없는 점 집합에서 형상을 읽는다",
-      "status": "planned",
-      "url": null,
+      "status": "published",
+      "url": "/notes/pointnet/",
       "phase": "대표 연구 보강",
       "scheduled_date": "2026-12-27",
       "note": "점 집합의 순열 불변 표현을 학습한다.",
-      "source": "https://arxiv.org/abs/1612.00593"
+      "source": "https://arxiv.org/abs/1612.00593",
+      "published_date": "2026-12-27"
     },
     {
       "day": 29,
