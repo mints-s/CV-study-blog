@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 29,
+  "next_day": 30,
   "items": [
     {
       "day": 1,
@@ -235,12 +235,13 @@
     {
       "day": 29,
       "title": "PointNet++ · 국소 이웃을 계층적으로 모은다",
-      "status": "planned",
-      "url": null,
+      "status": "published",
+      "url": "/notes/pointnet-plus-plus/",
       "phase": "후속 개선",
       "scheduled_date": "2026-12-30",
       "note": "국소 기하와 샘플 밀도 문제를 읽는다.",
-      "source": "https://arxiv.org/abs/1706.02413"
+      "source": "https://arxiv.org/abs/1706.02413",
+      "published_date": "2026-12-30"
     },
     {
       "day": 30,
