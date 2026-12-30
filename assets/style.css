@@ -121,3 +121,45 @@
 .hero h1 { line-height: 1.22; letter-spacing: -.045em; }
 .post h1, .page h1, .latest-caption strong { letter-spacing: -.035em; }
 .library[data-view="list"] .card-content h3 { font-weight: 600; }
+
+/* Screen-printed cover and a single-column catalogue. */
+.print-cover {
+  background: #681e32;
+  color: #fff1d9;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.05fr);
+  align-items: center;
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  padding: clamp(24px,4vw,58px);
+  margin-top: 16px;
+}
+.cover-title h1 {
+  font: 700 clamp(48px,6.5vw,92px)/1.12 "Noto Serif KR",Batang,serif;
+  letter-spacing: -.075em;
+  margin: 0 0 20px;
+}
+.cover-title em { font-weight: 600; font-style: normal; color: #ffcda9; }
+.cover-title a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; border-bottom: 1px solid currentColor; }
+.cover-etching { width: 100%; display: block; }
+.issue-lead { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: clamp(16px,4vw,56px); padding: 18px 0 22px; border-bottom: 3px double var(--accent); }
+.issue-label { font-size: .75rem; font-weight: 700; line-height: 1.55; color: var(--accent); }
+.issue-lead strong { font: 600 clamp(18px,2.4vw,30px)/1.5 "Noto Serif KR",Batang,serif; word-break: keep-all; overflow-wrap: anywhere; }
+.issue-lead > :last-child { font-size: 1.65rem; }
+.issue-lead:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.print-cover ~ .library { border-top: 0; }
+.library:not([data-view="list"]) .note-grid { grid-template-columns: minmax(0,1fr); }
+.library:not([data-view="list"]) .note-card { grid-template-columns: minmax(115px,21%) 1fr; gap: clamp(16px,4vw,56px); }
+.library:not([data-view="list"]) .card-art { display: grid; grid-template-columns: 1fr; justify-items: start; }
+.library:not([data-view="list"]) .card-art span { grid-row: 1; font-size: 1.35rem; }
+.library:not([data-view="list"]) .card-content h3 { font-size: clamp(21px,2.5vw,32px); }
+.library:not([data-view="list"]) .card-content p { max-width: 58ch; }
+@media (max-width: 600px) {
+  .print-cover { margin-inline: calc(-1 * var(--gutter)); margin-top: 0; padding: 28px var(--gutter); min-height: 225px; grid-template-columns: 1fr; }
+  .cover-etching { position: absolute; right: -17%; top: 5%; height: 90%; width: 70%; z-index: -1; }
+  .cover-title { width: max-content; max-width: 100%; background: linear-gradient(90deg,#681e32 70%,transparent); }
+  .issue-lead { gap: 12px; }
+  .library:not([data-view="list"]) .note-card { grid-template-columns: 76px minmax(0,1fr); gap: 16px; }
+  .library:not([data-view="list"]) .card-art span { font-size: 1rem; }
+}

@@ -3,18 +3,16 @@ layout: default
 title: "읽고, 이해하고, 연결하기"
 ---
 {% assign latest = site.posts.first %}
-<section class="hero">
-  <div class="hero-intro">
-    <h1>컴퓨터 비전<br><em>학습 노트</em></h1>
-    <p>카메라 기하부터 3차원 표현까지,<br>수식과 그림으로 읽는 컴퓨터 비전 논문과 기초 개념.</p>
-    <a class="roadmap-link" href="{{ '/roadmap/' | relative_url }}">학습 순서 보기 →</a>
+<section class="print-cover">
+  <div class="cover-title"><h1>컴퓨터 비전<br><em>학습 노트</em></h1>
+    <a href="{{ '/roadmap/' | relative_url }}">학습 순서 보기 ↗</a>
   </div>
-  {% if latest %}<a class="latest-note" href="{{ latest.url | relative_url }}">
-    {% if latest.cover %}<img src="{{ latest.cover | relative_url }}" alt="">{% endif %}
-    <span class="latest-caption"><span class="eyebrow">최신 노트{% if latest.series_day %} · DAY {{ latest.series_day }}{% endif %}</span>
-    <strong>{{ latest.title | escape }}</strong></span>
-  </a>{% endif %}
+  <img class="cover-etching" src="{{ '/assets/field-etching.svg' | relative_url }}" alt="">
 </section>
+{% if latest %}<a class="issue-lead" href="{{ latest.url | relative_url }}">
+  <span class="issue-label">최신 노트{% if latest.series_day %}<br>DAY {{ latest.series_day }}{% endif %}</span>
+  <strong>{{ latest.title | escape }}</strong><span aria-hidden="true">↗</span>
+</a>{% endif %}
 <section class="library"><div class="section-top"><h2>전체 노트 <small>{{ site.posts | size }}</small></h2><div class="note-tools"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="제목·태그 검색" aria-label="노트 검색"></label>
 <div class="view-switch" role="group" aria-label="노트 보기 방식" hidden>
   <button type="button" data-view="cards" aria-pressed="true" aria-label="도판 보기" title="도판 보기"><svg viewBox="0 0 22 22" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 3h6v6H3z M13 3h6v6h-6z M3 13h6v6H3z M13 13h6v6h-6z"/></svg></button>
