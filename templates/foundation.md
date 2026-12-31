@@ -9,7 +9,7 @@ topic: FOUNDATIONS
 tags: [vision]
 reading_time: 10
 ---
-<!-- templates/STYLE.md, templates/WORKFLOW.md를 따른다. -->
+<!-- 블로그 본문 문체: templates/STYLE.md / 게시 절차: templates/WORKFLOW.md -->
 > 1분 요약: 필요한 이유 / 원리 / 기억할 문장 / 적용 조건
 
 ## 전체 내용 요약
