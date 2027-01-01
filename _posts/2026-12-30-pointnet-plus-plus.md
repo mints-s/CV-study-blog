@@ -105,6 +105,6 @@ $$
 
 </details>
 
-다음 회차 **FlowNet3D**는 이 질문을 두 시점으로 넓힌다. 한 점군 안에서 특징을 만들었다면, 다음 점군에서는 어느 범위까지 찾아야 그 점의 이동을 추정할 수 있는가? [이전 글 PointNet]({{ '/notes/pointnet/' | relative_url }}) · [학습 지도]({{ '/roadmap/' | relative_url }})
+다음 회차 [FlowNet3D]({{ '/notes/flownet3d/' | relative_url }})는 이 질문을 두 시점으로 넓힌다. 한 점군 안에서 특징을 만들었다면, 다음 점군에서는 어느 범위까지 찾아야 그 점의 이동을 추정할 수 있는가? [이전 글 PointNet]({{ '/notes/pointnet/' | relative_url }}) · [학습 지도]({{ '/roadmap/' | relative_url }})
 
 **출처와 확인 범위.** 2026년 12월 30일 원문과 부록, 저자 README, TensorFlow MSG 분류 모델과 그룹화 함수를 확인했다. 직선 위 좌표 예제와 도식은 자체 계산이다. [원문·부록](https://arxiv.org/pdf/1706.02413v1) · [실행 문서](https://github.com/charlesq34/pointnet2) · [그룹화 코드](https://github.com/charlesq34/pointnet2/blob/master/utils/pointnet_util.py)

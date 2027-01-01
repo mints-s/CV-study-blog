@@ -5,7 +5,7 @@
   "slow_start_date": "2026-12-09",
   "slow_interval_days": 3,
   "execution_time": "05:00",
-  "next_day": 30,
+  "next_day": 31,
   "items": [
     {
       "day": 1,
@@ -246,12 +246,43 @@
     {
       "day": 30,
       "title": "FlowNet3D · 점 집합 사이의 장면 흐름을 추정한다",
-      "status": "planned",
-      "url": null,
+      "status": "published",
+      "url": "/notes/flownet3d/",
       "phase": "분야 간 연결",
       "scheduled_date": "2027-01-02",
       "note": "점군 표현을 두 시점의 운동 추정과 연결한다.",
-      "source": "https://arxiv.org/abs/1806.01411"
+      "source": "https://arxiv.org/abs/1806.01411",
+      "published_date": "2027-01-02"
+    },
+    {
+      "day": 31,
+      "title": "YOLO · 영상 전체에서 물체를 한 번에 검출한다",
+      "status": "planned",
+      "url": null,
+      "phase": "대표 연구 보강",
+      "scheduled_date": "2027-01-05",
+      "note": "격자별 출력과 검출 책임 할당을 읽는다.",
+      "source": "https://arxiv.org/abs/1506.02640"
+    },
+    {
+      "day": 32,
+      "title": "RetinaNet · 쉬운 배경 예제의 손실 비중을 줄인다",
+      "status": "planned",
+      "url": null,
+      "phase": "후속 개선",
+      "scheduled_date": "2027-01-08",
+      "note": "단일 단계 검출기의 전경·배경 불균형을 분석한다.",
+      "source": "https://arxiv.org/abs/1708.02002"
+    },
+    {
+      "day": 33,
+      "title": "Mask R-CNN · 물체 위치에서 개별 마스크로 확장한다",
+      "status": "planned",
+      "url": null,
+      "phase": "분야 간 연결",
+      "scheduled_date": "2027-01-11",
+      "note": "영역 검출과 인스턴스 분할의 위치 정렬을 연결한다.",
+      "source": "https://arxiv.org/abs/1703.06870"
     }
   ]
 }
